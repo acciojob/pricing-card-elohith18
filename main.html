@@ -1,16 +1,61 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Card</title>
+  <style>
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      width: 380px;
+      padding: 60px 30px;
+      background-color: #f1f1f1;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+    }
+
+    .card h1 {
+      font-size: 54px;
+      margin: 6px 0 0;
+    }
+
+    .card p {
+      font-size: 30px;
+      margin: 4px 0;
+    }
+
+    .card button {
+      padding: 18px 22px;
+      margin-top: 18px;
+      background-color: #f1665e;
+      color: #fff;
+      border: none;
+      border-radius: 20px;
+      font-size: 30px;
+      cursor: pointer;
+    }
+  </style>
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
-
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Heart-shaped tree in a field">
+    <h1>Pricing Card</h1>
+    <p>Price: Rs.200</p>
+    <p>Description: Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    <button>Buy Now</button>
+  </div>
 </body>
-
 </html>
